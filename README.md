@@ -1,2 +1,2 @@
 # amazon-brazil-sql-analysis
-Analyzed the Brazilian Olist E-commerce dataset using SQL to uncover insights into customer behavior, sales trends, product performance, payments, sellers, and delivery efficiency. Demonstrated data cleaning, transformation, querying, and business insight generation.
+This repository showcases an end-to-end SQL analysis of the Brazilian Olist E-commerce dataset. The project focuses on extracting meaningful business insights through data exploration, joins, aggregations, CTEs, and window functions. The findings highlight customer behavior, sales performance, payment trends, and operational efficiency to support data-driven business decisions.
